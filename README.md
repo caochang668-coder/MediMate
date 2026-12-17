@@ -1,1 +1,1 @@
-# medical
+MediMate is an intelligent healthcare assistant that answers everyday health and medical questions — from symptom guidance and medication reminders to pre-visit advice — delivering professional, reliable support anytime, anywhere. By resolving common, low-complexity concerns online, MediMate helps ease the burden on outpatient clinics, freeing quality care for those who truly need in-person consultation.
